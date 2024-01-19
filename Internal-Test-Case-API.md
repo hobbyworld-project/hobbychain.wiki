@@ -1,7 +1,7 @@
 
 # Introduction
 
-[case_img](https://raw.githubusercontent.com/hobbyworld-project/Wiki/master/images/img_1.jpg)
+![](https://raw.githubusercontent.com/hobbyworld-project/Wiki/master/images/img_1.jpg)
 
  Our testnet has been launched, and the following test cases are mainly aimed at conducting functional tests on the API of blockchain nodes.
 
